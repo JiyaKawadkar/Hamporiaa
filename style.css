@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* General Layout */
+body {
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Slider Section */
+.slider-container {
+  width: 100%;
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff0f5;
+  padding: 40px 20px;
+}
+
+.slider-images {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 10px;
+}
+
+.slider-img {
+  flex: 0 0 auto;
+  width: 120px;
+  height: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  scroll-snap-align: center;
+}
+
+.slider-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slider-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Active Image (clicked) */
+.slider-img.active {
+  width: 400px;
+  height: 555px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.details {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
+  background: rgba(255, 192, 203, 0.8);
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.details h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #8b0a50;
+}
+
+.details p {
+  font-size: 14px;
+  color: #5c0a33;
+}
+
+/* Section Styling */
+section {
+  padding: 60px 20px;
+}
+
+h2 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #e91e63;
+  text-align: center;
+}
+
+p {
+  color: #555;
+}
+
+/* Buttons */
+button, .btn {
+  background: #e91e63;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  background: #c2185b;
+}
